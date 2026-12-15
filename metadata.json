@@ -1,0 +1,6 @@
+{
+  "name": "Chroma Browser",
+  "description": "Fast, modern mobile web browser with 24dp rounded Material 3 surfaces, multi-tab browsing, Incognito mode, bookmarks, history, downloads, and built-in Dino Runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
